@@ -1,0 +1,13 @@
+# Core LLM + orchestration
+langchain-anthropic>=0.3.0
+langchain-core>=0.3.0
+langgraph>=0.3.0
+
+# Pydantic v2 for structured output schemas
+pydantic>=2.0.0
+
+# Typing backport (for TypedDict on Python 3.10)
+typing-extensions>=4.0.0
+
+# Anthropic SDK (transitive dep of langchain-anthropic, pinned for safety)
+anthropic>=0.40.0
